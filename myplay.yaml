@@ -1,0 +1,6 @@
+----
+- name: command
+  tasks:
+     - name: command
+       command: echo "welcome to github
+
